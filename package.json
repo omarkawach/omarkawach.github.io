@@ -9,11 +9,19 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.0",
-    "@astrojs/vue": "^5.1.4",
-    "astro": "^6.4.6",
-    "d3": "^7.9.0",
-    "vue": "^3.5.27"
+    "@astrojs/sitemap": "^3.7.8",
+    "@astrojs/vue": "^7.1.7",
+    "astro": "^7.5.2",
+    "d3": "^7.9.2",
+    "vue": "^3.5.47"
   },
-  "packageManager": "pnpm@10.17.0+sha512.fce8a3dd29a4ed2ec566fb53efbb04d8c44a0f05bc6f24a73046910fb9c3ce7afa35a0980500668fa3573345bd644644fa98338fa168235c80f4aa17aa17fbef"
+  "packageManager": "pnpm@10.34.10+sha512.d3f54fd81d194586d220d5aeb3989e627aa3cd0ad8a26162bae2a4a6e0a4178d5e99056d8d33f63034b0633da942c7f59f843baba3716a9837a826c9aaa01e4a",
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "pnpm": {
+    "overrides": {
+      "css-what@7": "^8.1.0"
+    }
+  }
 }
